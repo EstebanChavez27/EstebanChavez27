@@ -1,22 +1,10 @@
 ### ¡Hola, soy Esteban! 👋
 
-💬 Soy un profesor de música 🎼 convertido en **Front-End Dev** 💻.
+💬 De profesor de música 🎼 a **Web & WordPress Developer** 💻.
 
-🌱 Aprendiendo HTML5, CSS3 y Javascript de manera autodidacta.
+🎓 Estudiante de la **Tecnicatura Universitaria en Desarrollo Web** (UNER).
+🛠️ Especializado en el desarrollo de sitios y soluciones a medida con **WordPress**.
+🌱 Expandiendo constantemente mis habilidades en desarrollo frontend y tecnologías web.
+🎨 Mis pasiones fuera del código: la música 🎵, el cine 🎬 y la fotografía 📷.
 
-⚡ Tengo un humilde portfolio que pueden visitar en https://estebanchavez.dev.ar
-
-<!--
-**EstebanChavez27/EstebanChavez27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Podes ver mis proyectos y portfolio en [estebanchavez.dev.ar](https://estebanchavez.dev.ar)
