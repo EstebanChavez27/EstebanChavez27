@@ -2,7 +2,7 @@
 
 💬 De profesor de música 🎼 a **Web & WordPress Developer** 💻.
 
-🎓 **Técnico Universitaria en Desarrollo Web** (UNER).
+🎓 **Técnico Universitario en Desarrollo Web** (UNER).
 🛠️ Especializado en el desarrollo de sitios y soluciones a medida con **WordPress**.
 🌱 Expandiendo constantemente mis habilidades en desarrollo frontend y tecnologías web.
 🎨 Mis pasiones fuera del código: la música 🎵, el cine 🎬 y la fotografía 📷.
